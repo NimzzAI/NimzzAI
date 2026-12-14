@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,100:22C55E&height=180&section=header&text=Nimzz&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Android%20%26%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="Nimzz - Android & Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,100:22C55E&height=180&section=header&text=Nimzz&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Android%20and%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="Nimzz - Android & Web Developer" />
 
 <img src="https://files.catbox.moe/uvbo8w.jpg" width="750" alt="Banner" />
 
-<a href="https://github.com/Nimzz-pemboy">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1500&color=22C55E&center=true&vCenter=true&width=600&lines=Android+Developer;Web+%26+Web+App+Developer;WhatsApp+Bot+Engineer+(Baileys);Mobile-first+Coding+%3A+Termux+%2B+Acode;Tumbuh+sendiri+dalam+keadaan+tenang" alt="Typing SVG" />
+<a href="https://github.com/NimzzAI">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1500&color=22C55E&center=true&vCenter=true&width=600&lines=Android+Developer;Web+and+Web+App+Developer;WhatsApp+Bot+Engineer+(Baileys);Mobile-first+Coding+%3A+Termux+%2B+Acode;Tumbuh+sendiri+dalam+keadaan+tenang" alt="Typing SVG" />
 </a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Nimzz--pemboy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nimzz-pemboy)
-![Followers](https://img.shields.io/github/followers/Nimzz-pemboy?label=Followers&style=for-the-badge&color=22C55E&labelColor=14532D)
-<img src="https://komarev.com/ghpvc/?username=Nimzz-pemboy&label=Profile%20Views&color=22C55E&style=for-the-badge" alt="Profile views" />
+[![GitHub](https://img.shields.io/badge/GitHub-Nimzz--pemboy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NimzzAI)
+![Followers](https://img.shields.io/github/followers/NimzzAI?label=Followers&style=for-the-badge&color=22C55E&labelColor=14532D)
+<img src="https://komarev.com/ghpvc/?username=NimzzAI&label=Profile%20Views&color=22C55E&style=for-the-badge" alt="Profile views" />
 
 [Tentang](#tentang-saya) · [Fokus](#fokus) · [Tech Stack](#tech-stack) · [Statistik](#statistik) · [Roadmap](#roadmap)
 
@@ -79,7 +79,7 @@ const nimzz = {
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=Nimzz-pemboy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=NimzzAI&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -113,7 +113,7 @@ graph TB
 
 ### *"Tumbuh sendiri dalam keadaan tenang"*
 
-[![Follow](https://img.shields.io/badge/Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nimzz-pemboy)
+[![Follow](https://img.shields.io/badge/Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NimzzAI)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,100:22C55E&height=100&section=footer" width="100%" alt="Footer" />
 
