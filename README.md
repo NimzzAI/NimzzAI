@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,100:22C55E&height=180&section=header&text=Nimzz&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Android%20and%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="Nimzz - Android & Web Developer" />
 
-<img src="https://files.catbox.moe/uvbo8w.jpg" width="750" alt="Banner" />
+<img src="https://files.catbox.moe/r4xbmo.jpg" width="750" alt="Banner" />
 
 <a href="https://github.com/NimzzAI">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1500&color=22C55E&center=true&vCenter=true&width=600&lines=Android+Developer;Web+and+Web+App+Developer;WhatsApp+Bot+Engineer+(Baileys);Mobile-first+Coding+%3A+Termux+%2B+Acode;Tumbuh+sendiri+dalam+keadaan+tenang" alt="Typing SVG" />
